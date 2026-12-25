@@ -1,0 +1,12 @@
+# RouteProof
+
+> Review business website contact routes offline or use the optional paid Apify Actor to find sales, booking, support and general inquiry pages.
+
+- [Agent Skill](https://raw.githubusercontent.com/Nephtys000/routeproof/main/SKILL.md)
+- [Fictional JSON for offline evaluation](https://raw.githubusercontent.com/Nephtys000/routeproof/main/example.json)
+- [Installation and pricing](https://github.com/Nephtys000/routeproof)
+- [OpenAPI](https://api.apify.com/v2/acts/illyria~website-contact-route-finder/builds/default/openapi.json)
+- [Live Actor](https://apify.com/illyria/website-contact-route-finder)
+- [Authenticated MCP endpoint](https://mcp.apify.com/?tools=illyria/website-contact-route-finder)
+
+Live discovery requires authorization. Result fee is USD 0.003 per matched site including alternatives. Use 1 to 50 public HTTPS URLs. Never submit contact forms as part of this lookup.
