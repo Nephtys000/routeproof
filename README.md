@@ -2,7 +2,7 @@
 
 A business website can have six contact links. Which one goes to sales? RouteProof helps an agent find the right page and show why it picked it.
 
-[Try the paid website finder](https://apify.com/illyria/website-contact-route-finder?utm_source=github&utm_medium=readme) · [Read the free skill](SKILL.md) · [Inspect the OpenAPI schema](https://api.apify.com/v2/acts/illyria~website-contact-route-finder/builds/default/openapi.json)
+[Try the free interactive demo](https://nephtys000.github.io/routeproof/) · [Try the paid website finder](https://apify.com/illyria/website-contact-route-finder?utm_source=github&utm_medium=readme) · [Read the free skill](SKILL.md) · [Inspect the OpenAPI schema](https://api.apify.com/v2/acts/illyria~website-contact-route-finder/builds/default/openapi.json)
 
 ## Try a sales request without an account
 
