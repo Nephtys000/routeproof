@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can you beat the contact finder? | RouteProof</title>
+<meta name="description" content="Pick the best sales link before your AI agent does. Four fictional sites, one strong candidate. Try the free RouteProof challenge.">
+<meta property="og:title" content="Four links. Which one goes to sales?">
+<meta property="og:image" content="https://nephtys000.github.io/routeproof/quiz/Sales-link-quiz.png">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#112c27;background:#f6f4e9;font:17px/1.48 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:26px 5% 60px}a{color:inherit;text-underline-offset:4px}nav,section{display:flex;justify-content:space-between;align-items:center;gap:14px}nav{padding-bottom:18px;border-bottom:1px solid #acbdb1}h1{font-size:clamp(36px,6.6vw,67px);line-height:1;letter-spacing:-.055em;margin:40px 0 16px}h2{letter-spacing:-.04em}button,.cta{cursor:pointer;font:inherit;color:inherit;text-align:left;background:white;border:2px solid #112c27;padding:16px;border-radius:16px;display:block;width:100%;margin:10px 0;transition:.18s}button:hover,button:focus-visible,button[aria-pressed=true]{background:#c2fa65}button b{float:left;background:#112c27;color:white;margin-right:15px;border-radius:10px;padding:10px 16px}small{display:block;font:14px/1.5 monospace;overflow-wrap:anywhere}#answer{margin:16px 0;border-left:5px solid #149571;padding-left:14px}section{align-items:flex-start}video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#112c27}article{width:48%}.cta{width:auto;display:inline-block;background:#112c27;color:white;text-decoration:none;padding:12px 19px;margin-right:14px}#share{width:auto;display:inline-block;background:transparent;padding:12px 19px}footer{margin-top:30px;font-size:15px}p{max-width:650px}
+</style>
+<main><nav><strong>↗ RouteProof</strong><a href="../">Try the full checker</a></nav>
+<h1>Four links. Which one<br>goes to sales?</h1><p>Pick the strongest candidate for a sales inquiry. Each link comes from a different fictional company.</p>
+<div id="choices">
+<button><b>A</b>General inquiries<small>west.example/contact</small></button>
+<button><b>B</b>Talk to sales<small>south.example → other.example/sales</small></button>
+<button><b>C</b>Contact sales<small>north.example/contact-sales</small></button>
+<button><b>D</b>Report abuse<small>east.example/contact/abuse</small></button>
+</div>
+<p id="answer" aria-live="polite">Look at both the words and the destination.</p>
+<a class="cta" href="../">Test your own data ↗</a><button id="share">Share the quiz</button>
+<h2>Two 16-second demos</h2><section>
+<article><video controls playsinline preload="none" aria-label="How a contact path fooled our agent" poster="Wrong-page.png" src="Wrong-page.mp4"></video><b>The mistake that started it</b></article>
+<article><video controls playsinline preload="none" aria-label="Contact route quiz with answers" poster="Sales-link-quiz.png" src="Sales-link-quiz.mp4"></video><b>Watch the answers</b></article></section>
+<footer>RouteProof checks evidence and sends no messages. The demo is free. We operate the <a href="https://apify.com/illyria/website-contact-route-finder?utm_source=quiz">optional live Apify lookup</a> at $0.003 per matched site including alternatives.</footer>
+</main><script>
+const answers=['A general inbox might help. Can you find a department-specific link?','The label fits, but the destination leaves the company website. Verify the handoff first.','Yes. The label and host both match. This is a candidate for human review, not a guarantee of delivery.','The path contains “contact,” but the page is for abuse reports. That fooled our first version too.']
+const buttons=document.querySelectorAll('#choices button')
+buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.getElementById('answer').textContent=answers[i]})
+const share=document.getElementById('share')
+share.onclick=async()=>{const url='https://nephtys000.github.io/routeproof/quiz/';try{if(navigator.share)await navigator.share({title:document.title,url});else{await navigator.clipboard.writeText(url);share.textContent='Link copied'}}catch(e){if(e.name!=='AbortError')share.textContent=url}}
+document.querySelectorAll('video').forEach(v=>v.onplay=()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()}))
+</script></html>

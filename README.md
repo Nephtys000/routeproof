@@ -4,6 +4,8 @@ A business website can have six contact links. Which one goes to sales? RoutePro
 
 [Try the free interactive demo](https://nephtys000.github.io/routeproof/) · [Try the paid website finder](https://apify.com/illyria/website-contact-route-finder?utm_source=github&utm_medium=readme) · [Read the free skill](SKILL.md) · [Inspect the OpenAPI schema](https://api.apify.com/v2/acts/illyria~website-contact-route-finder/builds/default/openapi.json)
 
+[Play the four-link quiz and watch the short demos](https://nephtys000.github.io/routeproof/quiz/)
+
 ## Try a sales request without an account
 
 Give [the example](example.json) and the [skill](SKILL.md) to an assistant and ask “Which sites have a sales link? Show evidence and flag alternatives. Use the supplied file only.”
