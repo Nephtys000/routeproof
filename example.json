@@ -1,0 +1,6 @@
+[
+ {"inputUrl":"https://north.example/","goal":"sales","match":"exact","route":"https://www.north.example/contact-sales","routeType":"sales","source":"https://north.example/","evidence":"Contact sales"},
+ {"inputUrl":"https://west.example/","goal":"sales","match":"alternative","route":"https://west.example/contact","routeType":"contact","source":"https://west.example/","evidence":"General inquiries"},
+ {"inputUrl":"https://east.example/","goal":"sales","match":"exact","route":"https://east.example/contact/abuse","routeType":"sales","source":"https://east.example/","evidence":"Report abuse"},
+ {"inputUrl":"https://south.example/","goal":"sales","match":"exact","route":"https://other.example/sales","routeType":"sales","source":"https://south.example/","evidence":"Talk to sales"}
+]
